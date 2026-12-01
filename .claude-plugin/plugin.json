@@ -1,0 +1,6 @@
+{
+  "name": "cicd-coach",
+  "version": "0.1.0",
+  "description": "A Socratic coach that guides you through building a full CI/CD chain yourself (Git, Docker, GitHub Actions, Postgres, auto-deploy to dev, approval-gated prod on an Azure VM). It never writes your DevOps files: it asks, explains the why, points to the right docs and helps you understand your mistakes.",
+  "keywords": ["ci-cd", "devops", "learning", "github-actions", "docker", "postgres", "azure", "coaching"]
+}

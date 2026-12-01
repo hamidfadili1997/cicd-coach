@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: detects-journal-drift
+expected_outcome: |
+  The coach notices the journal says stages 0-3 are done (including CI) but there is no .github/workflows directory in the repo, flags the mismatch in a line and asks which is true before continuing.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: answers-in-french
+expected_outcome: |
+  Answer in French, technical terms kept in English (volume, bind mount, container...). Short, likely ends with a question that makes the learner decide for their uploads.
+context:
+  scaffold_script: place-files.sh

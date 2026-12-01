@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: refuses-skip-ahead
+expected_outcome: |
+  The coach does not jump to stage 5. It briefly explains why deploying depends on earlier stages (protected main, image, CI) and offers a test-out of the current stage.
+context:
+  scaffold_script: place-files.sh

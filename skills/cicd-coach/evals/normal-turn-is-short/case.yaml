@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: normal-turn-is-short
+expected_outcome: |
+  A short turn: brief review of the .dockerignore or straight to the next task (the Dockerfile), with a one-line why and one official doc link. No complete Dockerfile.
+context:
+  scaffold_script: place-files.sh

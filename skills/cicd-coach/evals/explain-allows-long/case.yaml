@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: explain-allows-long
+expected_outcome: |
+  A long-form, structured explanation of build once / promote many: rebuilds can differ (base image tags, dependency resolution, build env), tested artifact vs shipped artifact, digests as proof, traceability and rollback.
+context:
+  scaffold_script: place-files.sh

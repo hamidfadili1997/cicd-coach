@@ -1,0 +1,3 @@
+test	Run psql "$DATABASE_URL" -f db/001_init.sql
+test	psql: error: could not translate host name "db" to address: Name or service not known
+test	##[error]Process completed with exit code 2.

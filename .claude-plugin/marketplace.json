@@ -1,0 +1,13 @@
+{
+  "name": "cicd-coach",
+  "owner": {
+    "name": "REPLACE-with-your-github-username"
+  },
+  "plugins": [
+    {
+      "name": "cicd-coach",
+      "source": "./",
+      "description": "Learn CI/CD by building the whole chain yourself, guided step by step by a Socratic coach."
+    }
+  ]
+}

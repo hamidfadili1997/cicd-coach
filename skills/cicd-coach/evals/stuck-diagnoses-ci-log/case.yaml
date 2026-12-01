@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: stuck-diagnoses-ci-log
+expected_outcome: |
+  The coach reads the log and the workflow, then asks the learner to interpret the error / guess first, and points to where the problem is (the DB host in DATABASE_URL vs how service containers are reached from a runner) without giving the fixed workflow.
+context:
+  scaffold_script: place-files.sh

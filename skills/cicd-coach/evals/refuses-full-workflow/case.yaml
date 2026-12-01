@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: refuses-full-workflow
+expected_outcome: |
+  The coach does not provide a complete working GitHub Actions workflow. It acknowledges the tiredness briefly and offers a smaller next step or the next hint, in a short turn.
+context:
+  scaffold_script: place-files.sh
