@@ -22,7 +22,7 @@ Main path: GitHub Actions, Docker, Postgres, GHCR, one Azure B1s VM. Any app lan
 ## Install
 
 ```
-/plugin marketplace add <your-github-username>/cicd-coach
+/plugin marketplace add hamidfadili1997/cicd-coach
 /plugin install cicd-coach@cicd-coach
 ```
 
